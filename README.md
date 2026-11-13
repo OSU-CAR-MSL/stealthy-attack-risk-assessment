@@ -1,2 +1,11 @@
 # stealthy-attack-risk-assessment
-Model Free stelathy attack and its implication on ISO/SAE 21434
+Model Free stealthy attack and its implication on ISO/SAE 21434.
+
+This work investigates a model-free stealthy adversary targeting in-vehicle network and examines the implications for automotive cybersecurity risk assessment. Conventional stealthy false-data-injection (FDI) attacks often assume privileged knowledge of system dynamics, estimator parameters, or detector statistics, potentially understating the feasibility of adversaries operating with limited system information. We develop a model-free FDI attack that uses a Vector Autoregressive model with Exogenous inputs (VARX), identified from passively recorded nominal measurements, to characterize a compromised channel and construct attack sequences within a data-calibrated residual envelope. The construction requires no vehicle dynamics model, estimator parameters, assumed noise distribution, or detector knowledge. In a closed-loop lanekeeping benchmark, the attack induces a lateral displacement of 1.25 m, exceeding the specified 0.9 m half-lane width, and maintains the vehicle outside the lane corridor for 9.21 s. At a matched 1 % nominal false-alarm operating point, attackperiod alarm rates remain below 2.4 % across five learningbased in-vehicle intrusion detection systems (IDSs), a χ2 residual monitor, and a liveness monitor, compared with 66–100 % for conventional attack baselines. The proposed adversary achieves comparable physical impact and detector evasion to a privileged model-based adversary while requiring 13 fewer attack-potential points, increasing its assessed feasibility from Low to High under the considered ISO/SAE 21434 Threat Analysis and Risk Assessment (TARA). We further demonstrate that conventional impact-and-feasibility-based risk scoring can assign identical risk values to attacks exhibiting substantially different detector responses, and introduce a detection conditioned risk formulation to distinguish them. These findings highlight the importance of accounting for adversarial knowledge requirements and measured detectability when assessing cybersecurity risks in safety-critical vehicle systems.
+
+
+Fig. 1 shows a typical vehicle setting with lateral control and our proposed attack model. 
+
+<img width="1672" height="941" alt="sae_main_2" src="https://github.com/user-attachments/assets/f24d6d5e-76a4-442c-bc4e-85c95f624e52" />
+
+
