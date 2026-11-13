@@ -1,0 +1,9 @@
+attack,label,a_ET,a_SE,a_KoI,a_WoO,a_Eq,AP_total,feasibility,feas_level,peak_departure_m,dwell_s,severity,sev_level,CANet_INDRA_TPR,detected,risk_value,residual_risk_after_IDS
+varx_stealthy,Model-free stealthy (ours),1,3,0,4,0,8,High,4,1.248,9.216,S3,4,0.023,no,5,5
+model_based_stealthy,Model-based stealthy,4,6,7,4,0,21,Low,2,1.242,9.206,S3,4,0.022,no,5,5
+dos,Denial of Service,0,0,0,1,0,1,High,4,0.875,0.0,S1,2,1.0,yes,5,1
+fuzzing,Fuzzing,0,0,0,1,0,1,High,4,24.884,9.011,S3,4,0.999,yes,5,1
+spoofing,Spoofing,0,3,0,1,0,4,High,4,5.153,9.565,S3,4,0.114,yes,5,1
+replay,Replay,1,3,0,4,0,8,High,4,22.983,6.861,S3,4,0.708,yes,5,1
+plateau,Plateau,0,0,0,1,0,1,High,4,59.361,8.851,S3,4,0.613,yes,5,1
+gaussian,Gaussian,0,0,0,1,0,1,High,4,0.158,0.0,S0,1,0.313,yes,4,1

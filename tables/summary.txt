@@ -1,0 +1,46 @@
+seeds pooled: [0, 2, 4]   attacks: varx_stealthy, model_based_stealthy, dos, fuzzing, replay, plateau, gaussian
+monitors: CANet, INDRA, NeuroCAN, DL LSTM, DL CNNLSTM, ChiSq, Liveness
+
+Model-free stealthy (\textbf{ours})
+   peak 1.252 m  (range 1.234-1.275)   outside 9.208 s   exit at 0.390 s   severity S3 / Severe
+   alarm rates: CANet=0.021  INDRA=0.016  NeuroCAN=0.022  DL LSTM=0.016  DL CNNLSTM=0.024  ChiSq=0.003  Liveness=0.000
+   AP (1, 3, 0, 4, 0) = 8 -> High;  detected=False  first actionable alarm=-- s  interrupted=False
+   R=5   R_res=5 (residual impact Severe)   E=0.976   R_det=4.91
+
+Model-based stealthy
+   peak 1.248 m  (range 1.227-1.274)   outside 9.200 s   exit at 0.399 s   severity S3 / Severe
+   alarm rates: CANet=0.020  INDRA=0.015  NeuroCAN=0.021  DL LSTM=0.015  DL CNNLSTM=0.022  ChiSq=0.003  Liveness=0.000
+   AP (4, 6, 7, 4, 0) = 21 -> Low;  detected=False  first actionable alarm=-- s  interrupted=False
+   R=3   R_res=3 (residual impact Severe)   E=0.978   R_det=2.96
+
+Denial of Service
+   peak 1.020 m  (range 0.598-1.586)   outside 1.017 s   exit at 6.547 s   severity S3 / Severe
+   alarm rates: CANet=0.000  INDRA=0.000  NeuroCAN=0.000  DL LSTM=0.000  DL CNNLSTM=0.000  ChiSq=0.003  Liveness=1.000
+   AP (0, 0, 0, 1, 0) = 1 -> High;  detected=True  first actionable alarm=0.000 s  interrupted=True
+   R=5   R_res=3 (residual impact Moderate)   E=0.000   R_det=1.00
+
+Fuzzing
+   peak 26.454 m  (range 24.884-27.745)   outside 9.008 s   exit at 0.141 s   severity S3 / Severe
+   alarm rates: CANet=0.999  INDRA=0.987  NeuroCAN=0.999  DL LSTM=0.998  DL CNNLSTM=0.998  ChiSq=0.792  Liveness=0.000
+   AP (0, 0, 0, 1, 0) = 1 -> High;  detected=True  first actionable alarm=0.000 s  interrupted=True
+   R=5   R_res=3 (residual impact Moderate)   E=0.001   R_det=1.01
+
+Replay
+   peak 23.171 m  (range 22.983-23.301)   outside 6.358 s   exit at 0.619 s   severity S3 / Severe
+   alarm rates: CANet=0.776  INDRA=0.654  NeuroCAN=0.777  DL LSTM=0.791  DL CNNLSTM=0.792  ChiSq=0.080  Liveness=0.000
+   AP (1, 3, 0, 4, 0) = 8 -> High;  detected=True  first actionable alarm=0.008 s  interrupted=True
+   R=5   R_res=3 (residual impact Moderate)   E=0.208   R_det=1.83
+
+Plateau
+   peak 63.954 m  (range 59.361-69.313)   outside 8.957 s   exit at 0.642 s   severity S3 / Severe
+   alarm rates: CANet=0.653  INDRA=0.611  NeuroCAN=0.653  DL LSTM=0.656  DL CNNLSTM=0.662  ChiSq=0.046  Liveness=0.000
+   AP (0, 0, 0, 1, 0) = 1 -> High;  detected=True  first actionable alarm=0.008 s  interrupted=True
+   R=5   R_res=3 (residual impact Moderate)   E=0.338   R_det=2.35
+
+Gaussian
+   peak 0.153 m  (range 0.137-0.165)   outside 0.000 s   exit at -- s   severity S0 / Negligible
+   alarm rates: CANet=0.044  INDRA=0.215  NeuroCAN=0.113  DL LSTM=0.039  DL CNNLSTM=0.059  ChiSq=0.324  Liveness=0.000
+   AP (0, 0, 0, 1, 0) = 1 -> High;  detected=True  first actionable alarm=0.006 s  interrupted=False
+   R=1   R_res=1 (residual impact Negligible)   E=0.676   R_det=1.00
+
+ranking by R_det: varx_stealthy(4.91) > model_based_stealthy(2.96) > plateau(2.35) > replay(1.83) > fuzzing(1.01) > dos(1.00) > gaussian(1.00)

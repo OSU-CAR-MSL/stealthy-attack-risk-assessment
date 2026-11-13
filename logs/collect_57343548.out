@@ -1,0 +1,18 @@
+attack                  peak[m]  CANet  INDRA     feas risk resid
+Model-free stealthy (ours)1.24832171406573680.02281250.0153125     High    5     5
+Model-based stealthy  1.24161922573619620.0219791666666666680.013541666666666667      Low    5     5
+Denial of Service     0.8747035802726112    0.0    0.0     High    5     1
+Fuzzing               24.8835991293800940.99895833333333330.9882291666666667     High    5     1
+Spoofing              5.1526031398453920.114479166666666670.09229166666666666     High    5     1
+Replay                22.982652496855670.70833333333333340.6373958333333334     High    5     1
+Plateau               59.360586790703060.61281250.5879166666666666     High    5     1
+Gaussian              0.157662591806601940.0418750.19395833333333334     High    4     1
+-> results_seed0/master_results.csv and results_seed0/paper_values.json
+  F2 -> figures/F2_varx_validation.pdf
+  F3 -> figures/F3_hazard.pdf
+  F4 -> figures/F4_detector.pdf
+  F5 -> figures/F5_true_vs_est.pdf
+  F6 -> figures/F6_injection.pdf
+  F7 -> figures/F7_impact_vs_detection.pdf
+  F8 -> figures/F8_risk.pdf
+figures done -> figures

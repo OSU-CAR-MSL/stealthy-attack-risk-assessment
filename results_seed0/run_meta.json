@@ -1,0 +1,14 @@
+{
+  "n_dep": 12000,
+  "k0": 2400,
+  "Ts": 0.001,
+  "p": 40,
+  "tau_varx": 0.13878343944535332,
+  "tau_mb": 0.13752647374610846,
+  "train_maneuvers": [
+    "sinusoid",
+    "double_lane_change"
+  ],
+  "attack_maneuver": "lane_change",
+  "half_lane": 0.9
+}

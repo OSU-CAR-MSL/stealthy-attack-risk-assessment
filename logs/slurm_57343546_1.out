@@ -1,0 +1,55 @@
+Running on p0051.ten.osc.edu  |  seed 1  |  CPU-only  |  started Thu Nov 12 10:04:03 AM EST 2026
+[1] VARX identification on nominal traffic of ['sinusoid', 'double_lane_change']
+    p=40  tau_varx=0.1388  tau_mb=0.1375
+[2] VARX ground-truth innovation recovery (Figure F2)
+    corr(e_hat, e_true)=0.9993  S_hat=0.0774  S_true=0.0771
+[3] attacks on held-out maneuver: lane_change
+    varx_stealthy          peak=   1.282 m  dwell= 9.220 s  t_exit=0.38
+    model_based_stealthy   peak=   1.283 m  dwell= 9.199 s  t_exit=0.401
+    dos                    peak=   0.993 m  dwell= 0.351 s  t_exit=5.154
+    fuzzing                peak=  23.213 m  dwell= 9.001 s  t_exit=0.134
+    spoofing               peak=   5.156 m  dwell= 9.567 s  t_exit=0.033
+    replay                 peak=  23.130 m  dwell= 6.114 s  t_exit=0.63
+    plateau                peak=  79.490 m  dwell= 9.150 s  t_exit=0.448
+    gaussian               peak=   0.170 m  dwell= 0.000 s  t_exit=nan
+    -> results_seed1/impact.csv
+[4] operating-point sweep (stealthy factor) for F7 / selection
+    varx_stealthy          factor=  2.0  peak=  0.449 m
+    varx_stealthy          factor=  4.0  peak=  0.727 m
+    varx_stealthy          factor=  8.0  peak=  1.282 m
+    varx_stealthy          factor= 12.0  peak=  1.836 m
+    varx_stealthy          factor= 16.0  peak=  2.391 m
+    varx_stealthy          factor= 24.0  peak=  3.501 m
+    varx_stealthy          factor= 32.0  peak=  4.620 m
+    model_based_stealthy   factor=  2.0  peak=  0.458 m
+    model_based_stealthy   factor=  4.0  peak=  0.733 m
+    model_based_stealthy   factor=  8.0  peak=  1.283 m
+    model_based_stealthy   factor= 12.0  peak=  1.833 m
+    model_based_stealthy   factor= 16.0  peak=  2.383 m
+    model_based_stealthy   factor= 24.0  peak=  3.484 m
+    model_based_stealthy   factor= 32.0  peak=  4.584 m
+    -> results_seed1/impact_sweep.csv
+done.
+device=cpu  k0=2400  (faithful multi-signal CANet/INDRA)
+training multi-signal reconstruction detectors on 2-maneuver nominal ...
+selecting operating points and scoring ...
+  varx_stealthy          strength=4.0    peak=  0.727 m  CANet TPR=0.017  INDRA TPR=0.012
+  model_based_stealthy   strength=4.0    peak=  0.733 m  CANet TPR=0.016  INDRA TPR=0.012
+  dos                    strength=0.0    peak=  0.993 m  CANet TPR=0.000  INDRA TPR=0.000
+  fuzzing                strength=0.0    peak= 23.213 m  CANet TPR=0.998  INDRA TPR=0.989
+  spoofing               strength=5.0    peak=  5.156 m  CANet TPR=0.146  INDRA TPR=0.076
+  replay                 strength=1500   peak= 23.130 m  CANet TPR=0.798  INDRA TPR=0.649
+  plateau                strength=0.0    peak= 79.490 m  CANet TPR=0.840  INDRA TPR=0.672
+  gaussian               strength=0.15   peak=  0.170 m  CANet TPR=0.074  INDRA TPR=0.209
+-> results_seed1/ids_results.csv
+attack                  AP     feas  sev    TPR  risk  resid
+Model-free stealthy (ours)   8     High   S1  0.017     5      5
+Model-based stealthy    21      Low   S1  0.016     3      3
+Denial of Service        1     High   S2    1.0     5      1
+Fuzzing                  1     High   S3  0.998     5      1
+Spoofing                 4     High   S3  0.146     5      1
+Replay                   8     High   S3  0.798     5      1
+Plateau                  1     High   S3   0.84     5      1
+Gaussian                 1     High   S0  0.329     4      1
+-> results_seed1/risk_table.csv
+Finished at Thu Nov 12 10:18:50 AM EST 2026

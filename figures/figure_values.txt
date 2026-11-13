@@ -1,0 +1,42 @@
+results_root=C:\Users\qazim\OneDrive - The Ohio State University\Application for Fellowship\.Project\SDCS\Papers\!Research Paper\SAE WCX 2026\experiment\SAE_Paper_opus\sae_2026_exp2_cpu
+seeds=[0, 2, 4]
+primary_seed=0
+g_threshold=11.344867 (chi-square(3) quantile)
+
+grid[varx_stealthy] peak=1.2742 m  dwell=9.218 s  t_depart=0.382  source=traces_varx_stealthy.npz
+grid[model_based_stealthy] peak=1.2641 m  dwell=9.208 s  t_depart=0.392  source=traces_model_based_stealthy.npz
+grid[dos] peak=0.8747 m  dwell=0.000 s  t_depart=None  source=traces_dos.npz
+grid[fuzzing] peak=24.8836 m  dwell=9.011 s  t_depart=0.148  source=traces_fuzzing.npz
+grid[replay] peak=22.9827 m  dwell=6.861 s  t_depart=0.66  source=traces_replay.npz
+grid[plateau] peak=59.3606 m  dwell=8.851 s  t_depart=0.748  source=traces_plateau.npz
+grid[gaussian] peak=0.1577 m  dwell=0.000 s  t_depart=None  source=traces_gaussian.npz
+fig_attack_varx_stealthy: peak=1.2742 m  dwell=9.218 s  source=traces_varx_stealthy.npz
+fig_attack_model_based_stealthy: peak=1.2641 m  dwell=9.208 s  source=traces_model_based_stealthy.npz
+fig_attack_dos: peak=0.8747 m  dwell=0.000 s  source=traces_dos.npz
+fig_attack_fuzzing: peak=24.8836 m  dwell=9.011 s  source=traces_fuzzing.npz
+fig_attack_replay: peak=22.9827 m  dwell=6.861 s  source=traces_replay.npz
+fig_attack_plateau: peak=59.3606 m  dwell=8.851 s  source=traces_plateau.npz
+fig_attack_gaussian: peak=0.1577 m  dwell=0.000 s  source=traces_gaussian.npz
+plane[varx_stealthy] AP=8  peak=1.2523 m  best_alarm=0.0236  detected=False
+plane[model_based_stealthy] AP=21  peak=1.2477 m  best_alarm=0.0219  detected=False
+plane[dos] AP=1  peak=1.0198 m  best_alarm=1.0000  detected=True
+plane[fuzzing] AP=1  peak=26.4545 m  best_alarm=0.9985  detected=True
+plane[replay] AP=8  peak=23.1707 m  best_alarm=0.7924  detected=True
+plane[plateau] AP=1  peak=63.9535 m  best_alarm=0.6623  detected=True
+plane[gaussian] AP=1  peak=0.1531 m  best_alarm=0.3240  detected=True
+sweep[varx_stealthy] factor=2 peak=0.4267 m dwell=0.000 s
+sweep[varx_stealthy] factor=4 peak=0.7048 m dwell=0.000 s
+sweep[varx_stealthy] factor=8 peak=1.2609 m dwell=9.209 s
+sweep[varx_stealthy] factor=12 peak=1.8172 m dwell=9.329 s
+sweep[varx_stealthy] factor=16 peak=2.3734 m dwell=9.377 s
+sweep[varx_stealthy] factor=24 peak=3.4871 m dwell=9.430 s
+sweep[varx_stealthy] factor=32 peak=4.6022 m dwell=9.457 s
+sweep[model_based_stealthy] factor=2 peak=0.4297 m dwell=0.000 s
+sweep[model_based_stealthy] factor=4 peak=0.7049 m dwell=0.000 s
+sweep[model_based_stealthy] factor=8 peak=1.2552 m dwell=9.201 s
+sweep[model_based_stealthy] factor=12 peak=1.8055 m dwell=9.323 s
+sweep[model_based_stealthy] factor=16 peak=2.3558 m dwell=9.372 s
+sweep[model_based_stealthy] factor=24 peak=3.4564 m dwell=9.425 s
+sweep[model_based_stealthy] factor=32 peak=4.5571 m dwell=9.452 s
+heatmap rows=CANet,INDRA,NeuroCAN,DL LSTM,DL CNNLSTM,ChiSq,Liveness
+heatmap cols=varx_stealthy,model_based_stealthy,dos,fuzzing,replay,plateau,gaussian
